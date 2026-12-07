@@ -32,8 +32,9 @@ Each project card in [`index.html`](./index.html) presents **① The Operational
 1. **Sewing Line Capacity Planning & Workforce Allocation via MILP Optimization**
    - *Tech Stack:* Python, Gurobi MILP, Skill Matrix, Learning Curve, LaTeX Mathematical Model
    - *Repo:* [`nhdk270202/apparel-line-balancing-optimization`](https://github.com/nhdk270202/apparel-line-balancing-optimization)
-2. **SAP Order-to-Cash (O2C) Automation, Executive Power BI & TMS Logistics Enhancement** *(Mondelez International)*
-   - *Tech Stack:* Power BI, Power Automate, SAP T-Codes, Excel VBA, TMS GPS Tracking & Geo-fencing
+2. **CSnL Reporting Automation, Power BI KPI Cockpit & Warehouse Staging – TMS Coordination** *(Mondelēz International, 8-month contract, Apr 2026 – Dec 2026)*
+   - *Tech Stack:* Power BI, Power Automate, Power Query, Excel VBA, TMS GPS Tracking & Geofencing
+   - *Impact:* 15 recurring CSnL reports automated (~25 hours/month saved), real-time shipment monitoring across 5 transport vendors
 3. **Automated Warehouse Inventory Rollforward & Aging Alert System**
    - *Tech Stack:* SharePoint, Power Query (`M`), Office Scripts, Excel Data Model
    - *Repo:* [`nhdk270202/automation-warehouse-inventory-process`](https://github.com/nhdk270202/automation-warehouse-inventory-process)
