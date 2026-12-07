@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi" data-theme="dark">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -1757,8 +1757,8 @@
         </a>
       </nav>
       <div class="nav-actions">
-        <button class="btn" id="langToggleBtn" onclick="toggleLanguage()" title="Switch Language VI/EN">
-          🌐 <span id="langLabel">EN</span>
+        <button class="btn" id="langToggleBtn" onclick="toggleLanguage()" title="Switch Language EN/VI">
+          🌐 <span id="langLabel">VI</span>
         </button>
         <button class="btn" id="themeToggleBtn" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
           🌓
@@ -3244,7 +3244,7 @@
   <script>
     function toggleLanguage() {
       const html = document.documentElement;
-      const current = html.getAttribute('lang') || 'vi';
+      const current = html.getAttribute('lang') || 'en';
       const next = current === 'vi' ? 'en' : 'vi';
       html.setAttribute('lang', next);
       document.getElementById('langLabel').textContent = next === 'vi' ? 'EN' : 'VI';
